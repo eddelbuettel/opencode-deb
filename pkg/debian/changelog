@@ -1,16 +1,76 @@
-opencode (2.2.7) noble; urgency=medium
+opencode-terminal (2.5.1) noble; urgency=medium
+
+  * New version
+
+ -- Dirk Eddelbuettel <edd@debian.org>  Thu, 10 Dec 2026 06:38:20 -0600
+
+opencode-terminal (2.5.0) noble; urgency=medium
+
+  * New version
+
+ -- Dirk Eddelbuettel <edd@debian.org>  Wed, 09 Dec 2026 07:24:03 -0600
+
+opencode-terminal (2.4.6) noble; urgency=medium
+
+  * New version
+
+ -- Dirk Eddelbuettel <edd@debian.org>  Tue, 08 Dec 2026 03:16:04 -0600
+
+opencode-terminal (2.4.5) noble; urgency=medium
+
+  * New version
+
+ -- Dirk Eddelbuettel <edd@debian.org>  Sat, 05 Dec 2026 03:16:05 -0600
+
+opencode-terminal (2.4.4) noble; urgency=medium
+
+  * New version
+
+ -- Dirk Eddelbuettel <edd@debian.org>  Thu, 03 Dec 2026 03:16:14 -0600
+
+opencode-terminal (2.4.3) noble; urgency=medium
+
+  * New version
+
+ -- Dirk Eddelbuettel <edd@debian.org>  Mon, 30 Nov 2026 03:16:04 -0600
+
+opencode-terminal (2.4.2) noble; urgency=medium
+
+  * New version
+
+ -- Dirk Eddelbuettel <edd@debian.org>  Thu, 26 Nov 2026 03:16:08 -0600
+
+opencode-terminal (2.4.1) noble; urgency=medium
+
+  * New version
+
+ -- Dirk Eddelbuettel <edd@debian.org>  Tue, 24 Nov 2026 03:16:05 -0600
+
+opencode-terminal (2.3.2) noble; urgency=medium
+
+  * New version
+
+ -- Dirk Eddelbuettel <edd@debian.org>  Wed, 18 Nov 2026 03:16:06 -0600
+
+opencode-terminal (2.3.0) noble; urgency=medium
+
+  * New version
+
+ -- Dirk Eddelbuettel <edd@debian.org>  Sun, 15 Nov 2026 03:16:06 -0600
+
+opencode-terminal (2.2.7) noble; urgency=medium
 
   * New version
 
  -- Dirk Eddelbuettel <edd@debian.org>  Wed, 11 Nov 2026 03:26:04 -0600
 
-opencode (2.2.6) noble; urgency=medium
+opencode-terminal (2.2.6) noble; urgency=medium
 
   * New version
 
  -- Dirk Eddelbuettel <edd@debian.org>  Sat, 07 Nov 2026 10:52:20 -0600
 
-opencode (1.19.5) noble; urgency=medium
+opencode-terminal (1.19.5) noble; urgency=medium
 
   * New version
 

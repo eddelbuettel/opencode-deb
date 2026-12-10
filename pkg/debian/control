@@ -1,4 +1,4 @@
-Source: opencode
+Source: opencode-terminal
 Section: utils
 Priority: optional
 Maintainer: Dirk Eddelbuettel <edd@debian.org>
@@ -6,7 +6,7 @@ Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.7.4
 Homepage: https://opencode.ai
 
-Package: opencode
+Package: opencode-terminal
 Architecture: any
 Depends: ${shlibs:Depends}, ${misc:Depends}
 Description: Opencode as a .deb
