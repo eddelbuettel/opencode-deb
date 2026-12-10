@@ -7,11 +7,13 @@
 dir <- "~/git/opencode-deb/pkg"
 if (dir.exists(dir)) setwd(dir) else q(save="no")
 
+pkg <- "opencode-terminal"
+
 url <- "https://api.github.com/repos/anomalyco/opencode/releases"
 res <- jsonlite::fromJSON(url)
 releases <- gsub("^v", "", res$tag_name)    # as tag_name is "v1.1.2" etc
 ## opencode special
-releases <- releases[ !grepl("process-daemon", releases) ]
+releases <- releases[ !grepl("process-daemon", releases) & !grepl("cli-rs", releases)]
 release <- releases[1]
 
 ## old
@@ -24,7 +26,7 @@ release <- releases[1]
 
 
 chnglg <- readLines("debian/changelog")
-chnglg <- chnglg[grepl("^opencode \\(.*\\).*", chnglg)]
+chnglg <- chnglg[grepl(paste0("^", pkg, " \\(.*\\).*"), chnglg)]
 pkgs <- gsub(".*\\((.*)\\).*", "\\1", chnglg)
 
 
@@ -42,7 +44,7 @@ if (!file.exists(tgt)) {
 }
 
 Sys.setenv(EMAIL="edd@debian.org")
-cmd <- sprintf("dch --package opencode --newversion %s --distribution noble 'New version'", release)
+cmd <- sprintf("dch --package %s --newversion %s --distribution noble 'New version'", pkg, release)
 system(cmd)
 
 cmd <- "dpkg-buildpackage -us -uc -rfakeroot -tc"
@@ -50,7 +52,7 @@ system(cmd)
 
 unlink(tgt)
 
-newdeb <- paste0("../opencode_", release, "_amd64.deb")
+newdeb <- paste0("../", pkg, "_", release, "_amd64.deb")
 if (file.exists(newdeb))
     res <- file.copy(newdeb, "~/git/ppa-rstudio/docs")
 
